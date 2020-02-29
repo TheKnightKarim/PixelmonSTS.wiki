@@ -11,6 +11,7 @@ Features:
 - PC UI (Sell your pokes from the PC directly without needing to get them inside your party each time)
 - Bulk Selling (has a max number in the config and only possible from the PC menu)
 - Price/Stats button, changes the lore from price to stats and vice versa
+- Added Translation
 
 Requirements:
 - Ecolite
