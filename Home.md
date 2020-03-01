@@ -17,8 +17,7 @@ Requirements:
 - Ecolite
 - Pixelmon (of course)
 - LuckPerms (not necessary, but you won't have any cooldown specific to user/group)
-- Sponge
+- Sponge (Use the forge file if you don't want Sponge, this however will mean that you can't use custom currency/LP meta nodes)
 - GooeyLibs (Use shadow version if you don't have it on your server, if you do, just use the normal jar)
 
-Gonna make a forge only soon for the new comers to forge only land
 Please report bugs to me if you decide to use it thank you :D
