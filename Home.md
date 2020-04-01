@@ -13,6 +13,9 @@ Features:
 - Price/Stats button, changes the lore from price to stats and vice versa
 - Added Translation
 
+Commands:
+/sts (sts.base <- permission node)
+
 Requirements:
 - Ecolite
 - Pixelmon (of course)
