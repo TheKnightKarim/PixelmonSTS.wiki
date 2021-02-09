@@ -16,7 +16,7 @@ Commands:
 /sts (sts.command.sts & sts.base <- permission nodes)
 
 Requirements:
-- Pixelmon (of course)
+- Pixelmon
 - [GooeyLibs](https://github.com/landonjw/GooeyLibs/releases)
 
 Please report bugs to me if you decide to use it thank you :D
