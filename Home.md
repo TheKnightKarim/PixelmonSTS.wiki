@@ -1,13 +1,8 @@
 **PixelmonSTS**
-Description: Just a Sell to Server plugin for pokemon. If you don't know what STS is, it's just a GUI to sell your pokemon to the server for a certain currency! 
-- Custom Currency (check PixelmonSTS/config.cfg) [Default is Coin because that's what sponge's default currency is]
-- LP meta nodes for specific cooldowns 
-For normal pokemon: (/lp user/group name meta set sts.cooldown number) 
-For legendary pokemon: (/lp user/group name meta set sts.cooldown.legendary number) 
-For ultrabeast pokemon: (/lp user/group name meta set sts.cooldown.ultrabeast number) 
-[If you don't want to give specific cooldowns, the config already has a universal one]
-- Custom prices JSON (If you don't want to use the default config prices for a certain pokemon, you can specify the pokemon's name in the names slot (can be more than one, just seperate it with a ,)
-(It makes one for you as an example when you first launch with it, it's just a list of legendary pokemon with a 2x multiplier and a UB list with 1.5x multiplier)
+Description: Just a Sell to Server plugin for Pokémon. If you don't know what STS is, it's just a GUI to sell your Pokémon to the server! 
+
+- Custom prices JSON (If you don't want to use the default config prices for a certain Pokémon, you can specify the Pokémon's name in the names slot (can be more than one, just separate it with a ,)
+(It makes one for you as an example when you first launch with it, it's just a list of legendary Pokémon with a 2x multiplier and a UB list with 1.5x multiplier)
 - Egg config if you want to make eggs sellable (default is false)
 - You can disable boosters (check PixelmonSTS/boosters.cfg)
 - Logger to log every trade that happens with a timestamp
@@ -18,13 +13,10 @@ Features:
 - Added Translation
 
 Commands:
-/sts (sts.base <- permission node)
+/sts (sts.command.sts & sts.base <- permission nodes)
 
 Requirements:
-- Ecolite
 - Pixelmon (of course)
-- LuckPerms (not necessary, but you won't have any cooldown specific to user/group)
-- Sponge (Use the forge file if you don't want Sponge, this however will mean that you can't use custom currency/LP meta nodes)
-- GooeyLibs (Downloadable from Files on this repo!)
+- [https://github.com/landonjw/GooeyLibs/releases](GooeyLibs)
 
 Please report bugs to me if you decide to use it thank you :D
