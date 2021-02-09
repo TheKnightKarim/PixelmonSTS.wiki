@@ -17,6 +17,6 @@ Commands:
 
 Requirements:
 - Pixelmon (of course)
-- [https://github.com/landonjw/GooeyLibs/releases](GooeyLibs)
+- [GooeyLibs](https://github.com/landonjw/GooeyLibs/releases)
 
 Please report bugs to me if you decide to use it thank you :D
