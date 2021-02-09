@@ -1,4 +1,4 @@
-**PixelmonSTS**\n
+**PixelmonSTS**
 Description: Just a Sell to Server plugin for Pokémon. If you don't know what STS is, it's just a GUI to sell your Pokémon to the server! 
 
 - Custom prices JSON (If you don't want to use the default config prices for a certain Pokémon, you can specify the Pokémon's name in the names slot (can be more than one, just separate it with a ,)
