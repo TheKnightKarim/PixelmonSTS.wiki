@@ -12,7 +12,7 @@ Features:
 - Added Translation
 
 Commands:
-/sts (sts.command.sts & sts.base <- permission nodes)
+/sts (pixelmonsts.command.sts & sts.base <- permission nodes)
 
 Requirements:
 - Pixelmon
